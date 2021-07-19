@@ -8,3 +8,5 @@
 
 # spots
 * id - int
+* state
+* city
