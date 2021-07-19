@@ -17,6 +17,7 @@
 
 * `GET /:id` will pull up the relevant Spot
 * `POST /` will add a new spot
+* `POST /:id` will add a review to the Spot
 
 # Possum
 
