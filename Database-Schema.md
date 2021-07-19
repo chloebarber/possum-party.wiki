@@ -10,3 +10,4 @@
 * id - int
 * state
 * city
+* discovered_by_possum - FK to possums
